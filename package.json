@@ -1,0 +1,38 @@
+﻿{
+    "version":  "1.0.0",
+    "license":  "MIT",
+    "dependencies":  {
+
+                     },
+    "name":  "mev4-suite",
+    "scripts":  {
+                    "start":  "node index.js",
+                    "test":  "node test.js"
+                },
+    "bugs":  {
+                 "url":  "https://github.com/meta-evo-creator/mev4-suite/issues"
+             },
+    "description":  "Complete MEV4 Skill Suite - Part of MEV4 Skill System",
+    "engines":  {
+                    "node":  "\u003e=18.0.0"
+                },
+    "devDependencies":  {
+
+                        },
+    "keywords":  [
+                     "ai",
+                     "assistant",
+                     "mev4",
+                     "suite",
+                     "mev4",
+                     "openclaw",
+                     "skill"
+                 ],
+    "author":  "MetaEvo",
+    "repository":  {
+                       "type":  "git",
+                       "url":  "https://github.com/meta-evo-creator/mev4-suite.git"
+                   },
+    "homepage":  "https://github.com/meta-evo-creator/mev4-suite#readme",
+    "main":  "index.js"
+}
